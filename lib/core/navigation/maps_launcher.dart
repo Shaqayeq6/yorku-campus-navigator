@@ -11,7 +11,7 @@ class MapsLauncher {
     final destLat = to.lat;
     final destLng = to.lng;
 
-    // ✅ ANDROID: true turn-by-turn navigation
+    // ANDROID: true turn-by-turn navigation
     if (Platform.isAndroid) {
       final navUri = Uri.parse('google.navigation:q=$destLat,$destLng&mode=w');
       final ok = await launchUrl(navUri, mode: LaunchMode.externalApplication);
@@ -30,7 +30,7 @@ class MapsLauncher {
       return;
     }
 
-    // ✅ IOS: Apple Maps walking directions (turn-by-turn)
+    //  IOS: Apple Maps walking directions (turn-by-turn)
     final apple = Uri.parse(
       'http://maps.apple.com/?saddr=$fromLat,$fromLng&daddr=$destLat,$destLng&dirflg=w',
     );
