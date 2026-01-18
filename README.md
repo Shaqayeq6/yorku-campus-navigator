@@ -2,7 +2,7 @@
 
 A Flutter mobile app that helps York University students find campus buildings and get walking directions using Google Maps.
 
-This project was built as a learning and portfolio app using Flutter and location services.
+
 
 ---
 
